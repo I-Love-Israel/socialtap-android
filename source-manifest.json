@@ -6,7 +6,7 @@
   },
   {
     "path": "AndroidManifest.xml",
-    "sha256": "713e7e129f3c905f739e1c50890ad330583645bacfa60b39e2f01e4ba78ddc26",
+    "sha256": "8da06aa4c5e958c412afb291c3b85352f4692f532429de061104de4307c049f6",
     "bytes": 1794
   },
   {
@@ -51,8 +51,8 @@
   },
   {
     "path": "src/socialtap/bluewhite/android/Api.java",
-    "sha256": "07af87830d352d646191e555b4de40be46afa9ebd5ac5616bbf476a5bbb4ee35",
-    "bytes": 13452
+    "sha256": "4bc6d6c76c8a4b689f0fc562d875d8172d66f30aea4f9922b8318718eab7896d",
+    "bytes": 13799
   },
   {
     "path": "src/socialtap/bluewhite/android/ApiOrigin.java",
